@@ -1,0 +1,39 @@
+{
+  "_comment": "Scope checklist for a long-running agent. The coding agent edits ONLY the `passes` field — never remove or rewrite entries (that risks dropping functionality). Mark `passes:true` only after real end-to-end verification. JSON is used deliberately: the model is less likely to overwrite it than Markdown.",
+  "features": [
+    {
+      "id": "F001",
+      "category": "functional",
+      "description": "User can create a new item and see it persisted after reload",
+      "steps": [
+        "Navigate to the main interface",
+        "Create a new item",
+        "Reload the page",
+        "Verify the item is still present"
+      ],
+      "passes": false
+    },
+    {
+      "id": "F002",
+      "category": "functional",
+      "description": "External API call retries on transient failure and surfaces a typed error on permanent failure",
+      "steps": [
+        "Trigger an action that calls the external API",
+        "Simulate a 503, verify it retries with backoff",
+        "Simulate a 400, verify a { code, message, retryable:false } error is returned"
+      ],
+      "passes": false
+    },
+    {
+      "id": "F003",
+      "category": "non-functional",
+      "description": "No secrets are logged; structured logger is used for all API errors",
+      "steps": [
+        "Exercise the error paths",
+        "Inspect logs for absence of tokens/keys",
+        "Confirm errors are logged via the structured logger"
+      ],
+      "passes": false
+    }
+  ]
+}

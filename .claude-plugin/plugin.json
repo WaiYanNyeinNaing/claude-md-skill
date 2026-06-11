@@ -1,0 +1,13 @@
+{
+  "name": "claude-md",
+  "description": "Best practices for writing, structuring, auditing, and improving CLAUDE.md context files for Claude Code projects, plus an agentic / long-running engineering module.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Wai Yan Nyein Naing",
+    "url": "https://github.com/WaiYanNyeinNaing"
+  },
+  "homepage": "https://github.com/WaiYanNyeinNaing/claude-md-skill",
+  "repository": "https://github.com/WaiYanNyeinNaing/claude-md-skill",
+  "license": "Apache-2.0",
+  "keywords": ["claude-code", "claude", "agent-skills", "claude-md", "context-engineering"]
+}

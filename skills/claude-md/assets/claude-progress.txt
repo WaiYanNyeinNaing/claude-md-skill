@@ -1,0 +1,33 @@
+CLAUDE PROGRESS LOG
+===================
+Append-only-ish running log of project state across sessions. Each session:
+reads this at the start, updates it at the end. Keep it terse and current.
+
+LAST UPDATED: <date / session marker>
+
+CURRENT STATE (one paragraph: what works, what's the latest known-good commit)
+-----------------------------------------------------------------------------
+<e.g. Core CRUD + auth working as of commit a1b2c3d. Dev server starts via
+./init.sh on :3000. External API integration stubbed, not yet wired.>
+
+COMPLETED
+---------
+- [F001] Item create + persist — verified end-to-end (commit a1b2c3d)
+- [F00x] ...
+
+IN PROGRESS (the ONE feature being worked this session)
+-------------------------------------------------------
+- [F002] API retry/backoff — backoff util written, error mapping TODO
+
+NEXT UP (priority order)
+------------------------
+- [F002] Finish error mapping + tests
+- [F003] Secret-logging audit
+
+KNOWN ISSUES / BLOCKERS
+-----------------------
+- <e.g. Puppeteer MCP can't see native alert modals — verify those manually>
+
+NOTES FOR NEXT SESSION (decisions / "why", since compaction drops these)
+------------------------------------------------------------------------
+- <e.g. Chose SDK over raw fetch because retries are built in. Do not switch.>

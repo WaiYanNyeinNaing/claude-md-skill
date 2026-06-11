@@ -1,0 +1,14 @@
+{
+  "name": "claude-md-marketplace",
+  "owner": {
+    "name": "Wai Yan Nyein Naing",
+    "url": "https://github.com/WaiYanNyeinNaing"
+  },
+  "plugins": [
+    {
+      "name": "claude-md",
+      "source": "./",
+      "description": "Best practices for writing, auditing, and maintaining CLAUDE.md context files for Claude Code projects, plus an agentic / long-running engineering module (memory layers, the initializer + coding-agent harness, surviving context compaction)."
+    }
+  ]
+}
